@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TROPICUTS – Fresh Fruit, Easy to Enjoy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#atas">TROPI<b>CUTS</b></a>
+<nav class="links"><a class="hide" href="#menu">Menu</a><a class="hide" href="#buah">Buah</a><a class="hide" href="#keunggulan">Keunggulan</a><a class="hide" href="#cara-pesan">Cara pesan</a>
+<button class="cartbtn" id="openCart" aria-label="Buka keranjang">Keranjang (<span id="cnt">0</span>)</button></nav>
+</div></header>
+
+<main id="atas">
+<div class="wrap hero">
+<div>
+<h1>Buah segar, tinggal santap.</h1>
+<p>Semangka, melon, mangga, dan buah tropis lain yang sudah dicuci, dipotong, dan dikemas rapi dalam foam tray. Tanpa kupas, tanpa ribet.</p>
+<a class="btn" href="#menu">Pesan sekarang</a><a class="btn alt" href="#cara-pesan">Cara pesan</a>
+</div>
+<div class="tray" aria-hidden="true"><div class="grid" id="trayGrid"></div><small>Fresh Fruit, Easy to Enjoy</small></div>
+</div>
+
+<section id="menu"><div class="wrap">
+<h2>Menu buah potong</h2>
+<p class="sub">Isi bisa berganti sesuai musim dan ketersediaan buah. Saus dikemas terpisah supaya buah tidak cepat lembek.</p>
+<div class="cards" id="menuCards"></div>
+<p class="note">Saus (yogurt, madu, atau SKM) bersifat opsional. Yogurt dan SKM mengandung susu, jadi beri tahu kami jika kamu punya alergi.</p>
+</div></section>
+
+<section id="buah"><div class="wrap">
+<h2>Buah pilihan kami</h2>
+<p class="sub">Buah segar yang kami pakai untuk setiap tray, dipilih dan dipotong rapi.</p>
+<div class="fruits" id="fruitGrid"></div>
+</div></section>
+
+<section id="keunggulan" class="why"><div class="wrap">
+<h2>Kenapa TROPICUTS</h2>
+<p class="sub">Dibuat untuk yang ingin makan buah tapi tidak sempat menyiapkannya.</p>
+<div class="cards">
+<div class="card"><div class="em">⚡</div><h3>Praktis</h3><p>Sudah dicuci, dipotong, dan dikemas. Buka tutup, langsung makan.</p></div>
+<div class="card"><div class="em">🍉</div><h3>Variatif</h3><p>Kombinasi buah berganti sesuai musim, jadi tidak membosankan.</p></div>
+<div class="card"><div class="em">🍯</div><h3>Sesuai selera</h3><p>Pilih saus yogurt, madu, atau SKM, atau tanpa saus sama sekali.</p></div>
+<div class="card"><div class="em">📸</div><h3>Menarik</h3><p>Kemasan transparan memperlihatkan kesegaran buah dan enak difoto.</p></div>
+</div></div></section>
+
+<section id="cara-pesan"><div class="wrap">
+<h2>Cara pesan</h2>
+<p class="sub">Kami memakai sistem pre-order dan produksi bertahap supaya buah selalu segar dan tidak banyak terbuang.</p>
+<ol class="steps">
+<li><b>Pilih menu</b><br>Tambahkan varian favoritmu ke keranjang.</li>
+<li><b>Isi data pesanan</b><br>Nama, tanggal ambil, dan catatan seperti pilihan saus.</li>
+<li><b>Kirim lewat WhatsApp</b><br>Pesanan otomatis tersusun, tinggal kirim.</li>
+<li><b>Ambil buahmu</b><br>Kami siapkan segar sesuai jadwal pre-order.</li>
+</ol>
+<p class="note">Penjualan awal berpusat di lingkungan kampus, sekolah, perumahan, kegiatan olahraga, bazar, dan acara komunitas.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">TROPICUTS · Kelompok 6 · Start Up Bisnis · International Women University, Bandung · 2026</div></footer>
+
+<aside id="drawer" aria-label="Keranjang">
+<button class="close" id="closeCart" aria-label="Tutup keranjang">×</button>
+<h2>Keranjang pesanan</h2>
+<div id="items"></div>
+<div class="total"><span>Total</span><span id="total">Rp0</span></div>
+<label>Nama<input id="nama" autocomplete="name" placeholder="Nama kamu"></label>
+<label>Tanggal ambil<input id="tgl" type="date"></label>
+<label>Lokasi / catatan<textarea id="cat" rows="2" placeholder="Contoh: ambil di kampus, saus dipisah"></textarea></label>
+<button class="wa" id="wa">Pesan lewat WhatsApp</button>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
